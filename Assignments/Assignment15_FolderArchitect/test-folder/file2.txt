@@ -1,0 +1,12 @@
+welcome to file 2
+
+➡️To Get all files:
+http://localhost:3000/files
+
+
+➡️To Read file:
+http://localhost:3000/file/file2.txt
+
+
+➡️To Copy file:
+http://localhost:3000/copy/file2.txt

@@ -1,0 +1,22 @@
+.card {
+  border: 2px solid #333;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  text-align: center;
+  background-color: #e6f2ff;
+}
+
+input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: lightblue;
+}

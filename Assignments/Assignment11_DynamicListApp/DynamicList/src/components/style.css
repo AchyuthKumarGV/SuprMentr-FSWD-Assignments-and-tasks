@@ -1,0 +1,20 @@
+.card {
+  border: 2px solid #333;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  color: crimson;
+  background-color: aqua;
+}
+
+input {
+  padding: 8px;
+  margin-right: 10px;
+}

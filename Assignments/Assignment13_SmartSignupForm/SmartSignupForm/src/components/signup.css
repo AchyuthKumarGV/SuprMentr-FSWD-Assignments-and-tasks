@@ -1,0 +1,26 @@
+.form {
+  border: 2px solid #333;
+  padding: 20px;
+  margin: 50px auto;
+  width: 300px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: #f4f4f4;
+}
+
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+p {
+  margin-top: 10px;
+  font-weight: bold;
+}

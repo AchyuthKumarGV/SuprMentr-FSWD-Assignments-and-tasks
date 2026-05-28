@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background-color: #e6f2ff;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+img {
+    border-radius: 50%;
+    border: 3px solid black;
+}
+
+ul, ol {
+    display: inline-block;
+    text-align: left;
+}
+
+a {
+    color: red;
+    text-decoration: none;
+}
+
+a:hover {
+    color: green;
+}
+
+p {
+    font-size: 18px;
+}
